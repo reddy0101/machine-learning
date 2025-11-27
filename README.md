@@ -33,4 +33,4 @@ The trained model is used to make predictions on the test dataset.
 The predictions are saved to a CSV file (submission.csv) for submission.
 Additional Notes
 The submission.csv file contains the predicted house prices for the test dataset.
-The trained model (gbr.pkl) is stored as a pickle file for future use or deployment.
+The trained model (gbr.pkl) is stored as a pickle file for future use or deployments.
